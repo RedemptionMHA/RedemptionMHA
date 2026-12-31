@@ -20,8 +20,6 @@ I learn by building, investigating failures, and continually improving what I cr
 ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=RedemptionMHA&theme=aura&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=RedemptionMHA&theme=aura&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=RedemptionMHA&theme=aura&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 ### ✍️ Random Dev Quote
