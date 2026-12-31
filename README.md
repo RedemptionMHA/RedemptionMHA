@@ -1,24 +1,30 @@
-<h1 align="center">Hi, I'm Redemption 👋</h1>
-<p align="center"><em>I'm a developer with a strong interest in open\-source software and the inner workings of technology\.</em></p>
-
-<p align="center">𝕏 <a href="https://x.com/RedemptionMHA">@RedemptionMHA</a>&nbsp;&nbsp;·&nbsp;&nbsp;🪪 <a href="https://devbio.me/RedemptionMHA">devbio</a></p>
-
-## About
-
-🐧 Linux & Open Source: Exploring the Linux ecosystem, customizing Fedora, and fine-tuning systems for performance, efficiency, and reliability.
-
-🦀 Software Development: Building practical applications, experimenting with programming languages, and exploring systems programming and software architecture.
-
-🌐 Web Development: Designing and developing modern, responsive, and intuitive web experiences with a focus on usability and clean interfaces.
-
-⚙️ Hardware & Performance: Exploring hardware capabilities, troubleshooting complex issues, and optimizing the interaction between software and hardware.
-
+# 💫 About Me:
+🐧 Linux & Open Source: Exploring the Linux ecosystem, customizing Fedora, and fine-tuning systems for performance, efficiency, and reliability.<br><br>
+🦀 Software Development: Building practical applications, experimenting with programming languages, and exploring systems programming and software architecture.<br><br>
+🌐 Web Development: Designing and developing modern, responsive, and intuitive web experiences with a focus on usability and clean interfaces.<br><br>
+⚙️ Hardware & Performance: Exploring hardware capabilities, troubleshooting complex issues, and optimizing the interaction between software and hardware.<br><br>
 I learn by building, investigating failures, and continually improving what I create.
 
-## Stack
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rdn.mha) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/redemptionmha)
 
-![rust](https://devbio.me/api/tools/badges/rust.svg) ![python](https://devbio.me/api/tools/badges/python.svg) ![javascript](https://devbio.me/api/tools/badges/javascript.svg)
+# 💻 Tech Stack:
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+![SketchUp](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white)
+![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
 
-## Stats
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=RedemptionMHA&theme=aura&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=RedemptionMHA&theme=aura&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=RedemptionMHA&theme=aura&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-<p align="center"><img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RedemptionMHA&layout=compact&theme=tokyonight&hide_border=true" alt="" /></p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
